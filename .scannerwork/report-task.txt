@@ -1,6 +1,0 @@
-projectKey=e-corp-demo_abap-goof_73584b91-2146-47b1-a7c1-358cec2a5f9c
-serverUrl=https://mathiasconradt.ngrok.io
-serverVersion=2025.4.2.112048
-dashboardUrl=https://mathiasconradt.ngrok.io/dashboard?id=e-corp-demo_abap-goof_73584b91-2146-47b1-a7c1-358cec2a5f9c
-ceTaskId=70671e09-3c9c-4428-b63a-c9abcc704e5e
-ceTaskUrl=https://mathiasconradt.ngrok.io/api/ce/task?id=70671e09-3c9c-4428-b63a-c9abcc704e5e
